@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kylon — Маркетплейс</title>
+  <link rel="stylesheet" crossorigin href="/assets/index-BkqPYXq7.css">
+</head>
+<body>
+ 
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <button class="hamburger" id="openSidebar" aria-label="Каталог">
+          <span></span>
+        </button>
+        <div class="title">Kylon</div>
+      </div>
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="Поиск по товарам..." />
+        <button id="searchBtn">Найти</button>
+      </div>
+      <div class="actions">`
+        <a class="action-btn" href="cart.html">🛒 Корзина</a>
+        <div>
+          <button class="action-btn" id="profileBtn">👤 Личный кабинет</button>
+          <div class="user-name" id="userNameLabel"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <aside class="sidebar" id="sidebar">
+    <h3>Каталог</h3>
+    <div class="cat-list">
+     
+      <div class="cat-item">
+        <div class="cat-header">
+          <button data-filter="men">Мужская одежда</button>
+          <button class="toggle-sub" aria-label="Показать подгруппы">▾</button>
+        </div>
+        <div class="sub">
+          <button data-filter="men_shoes">Обувь</button>
+          <button data-filter="men_outerwear">Верхняя одежда</button>
+          <button data-filter="men_pants">Штаны</button>
+          <button data-filter="men_accessories">Аксессуары</button>
+        </div>
+      </div>
+    
+      <div class="cat-item">
+        <div class="cat-header">
+          <button data-filter="women">Женская одежда</button>
+          <button class="toggle-sub" aria-label="Показать подгруппы">▾</button>
+        </div>
+        <div class="sub">
+          <button data-filter="women_shoes">Обувь</button>
+          <button data-filter="women_outerwear">Верхняя одежда</button>
+          <button data-filter="women_pants">Штаны</button>
+          <button data-filter="women_accessories">Аксессуары</button>
+        </div>
+      </div>
+     
+      <div class="cat-item">
+        <div class="cat-header">
+          <button data-filter="gadgets">Гаджеты</button>
+        </div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-header">
+          <button data-filter="decor">Декор</button>
+        </div>
+      </div>
+      <div class="cat-item">
+        <div class="cat-header">
+          <button data-filter="fitness">Фитнес товары</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal" id="profileModal" role="dialog" aria-modal="true">
+    <header>
+      <div>Личный кабинет</div>
+      <button class="close" id="closeModal">✕</button>
+    </header>
+    <div class="content" id="modalContent"></div>
+  </div>
+
+
+  <main class="container">
+    <h2 class="section-title" id="currentSection">Все товары</h2>
+    <div class="grid" id="productGrid"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
